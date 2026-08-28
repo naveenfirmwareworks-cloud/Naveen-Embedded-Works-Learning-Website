@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practical Mini Project — Level 1 | Naveen Embedded Works</title><link rel="stylesheet" href="../../css/style.css"></head><body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="../../index.html"><span class="brand-mark">&lt;/&gt;</span><span>NAVEEN <b>EMBEDDED</b><small>WORKS</small></span></a><nav class="nav"><a href="index.html">Course</a><a href="../../index.html#projects">Projects</a><a href="../../index.html#code">Code</a><a href="../../index.html#docs">Docs</a></nav></div></header>
+<main><section class="lesson-hero"><div class="container"><span class="kicker">LEVEL 01 / LESSON 10</span><h1>Practical Mini Project</h1><p>Build a simple push-button input and LED output experiment on an STM32 development board. The goal is to connect voltage levels, pull resistors, GPIO configuration and firmware behavior.</p></div></section>
+<section class="section"><div class="container lesson-layout"><aside class="lesson-sidebar"><a href="index.html">← Course overview</a><strong>LESSONS</strong><a class="" href="lesson-1.html">01 · Binary & Hexadecimal</a><a class="" href="lesson-2.html">02 · Logic Gates</a><a class="" href="lesson-3.html">03 · Digital Signals</a><a class="" href="lesson-4.html">04 · Voltage Levels</a><a class="" href="lesson-5.html">05 · Pull-up & Pull-down</a><a class="" href="lesson-6.html">06 · Combinational Logic</a><a class="" href="lesson-7.html">07 · Sequential Logic</a><a class="" href="lesson-8.html">08 · Timing Concepts</a><a class="" href="lesson-9.html">09 · Reading Schematics</a><a class="active" href="lesson-10.html">10 · Practical Mini Project</a><a class="" href="lesson-11.html">11 · Interview Questions</a></aside><article class="lesson-content"><span class="kicker">01 / PRACTICAL LAB</span><h2>Push button → GPIO → LED</h2><p>Build a simple push-button input and LED output experiment on an STM32 development board. The goal is to connect voltage levels, pull resistors, GPIO configuration and firmware behavior.</p>
+        <div class="info-grid"><div><b>HARDWARE</b><p>MCU board, push button, LED/resistor and jumper wires.</p></div><div><b>FIRMWARE</b><p>Configure one GPIO as input and another as output.</p></div><div><b>OBSERVE</b><p>Press the button and verify the output transition.</p></div><div><b>DEBUG</b><p>Check pin mode, pull configuration and actual voltage.</p></div></div>
+        <ol class="project-steps"><li>Configure an input pin</li><li>Use an internal pull-up or pull-down where appropriate</li><li>Configure an LED output</li><li>Read the input and change the output</li><li>Verify the signal with a meter or logic analyzer</li></ol>
+        <div class="code-placeholder"><div class="window-bar"><span></span><span></span><span></span><b>gpio_lab.c</b></div><pre><code><span class="comment">// V1.3 lab skeleton</span>
+<i>int</i> main(<i>void</i>)
+{
+    <span class="comment">// Configure input GPIO</span>
+    <span class="comment">// Configure output GPIO</span>
+    <i>while</i> (1)
+    {
+        <span class="comment">// Read button → drive LED</span>
+    }
+}</code></pre></div>
+        <div class="takeaway"><b>KEY TAKEAWAY</b><p>Always verify both firmware configuration and the physical electrical state.</p></div><div class="lesson-nav"><a class="btn secondary" href="lesson-9.html">← Previous</a><a class="btn primary" href="lesson-11.html">Interview Questions →</a></div></article></div></section></main>
+<footer><div class="container copyright">© 2026 Naveen Embedded Works.</div></footer></body></html>
