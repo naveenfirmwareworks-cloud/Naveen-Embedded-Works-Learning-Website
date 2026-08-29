@@ -1,40 +1,122 @@
-# Naveen Embedded Works — Version 1
+# Naveen Embedded Works
 
-A responsive static website prototype for an Embedded Systems learning platform.
+**Learn Embedded Systems from Fundamentals to Real-World Firmware Development**
 
-## Included
-- Responsive dark engineering UI with light-mode toggle
-- Hero section
-- 20-level learning roadmap
-- Practical engineering method section
-- Featured projects
-- Code lab
-- Blog cards
-- Documentation/reference center
-- Engineering tools section
-- Search modal with sample results
-- Mobile navigation
-- No backend or external framework required
+Naveen Embedded Works is an educational platform focused on practical Embedded Systems, Firmware Development, Bare-Metal Programming, Driver Development, and Automotive Embedded Systems.
 
-## Run locally
-Open `index.html` directly in a browser, or use VS Code Live Server.
+The goal is to bridge the gap between theoretical concepts and real engineering implementation.
 
-## Next build stages
-1. Replace placeholder links with real pages.
-2. Add Markdown/HTML lesson content.
-3. Connect GitHub repository.
-4. Deploy to Cloudflare Pages.
-5. Add file/object storage for large assets.
-6. Add database/authentication only when progress/quizzes are needed.
+## Engineering Learning Approach
 
+Learn → Understand → Implement → Debug → Build
 
-## V1.2 content
-Level 0 now contains real introductory Embedded Systems content, practical checklists, a STM32F103C6T6A GPIO bring-up mini-project, and interview questions. Other levels retain their course structure and will be developed progressively.
+Topics are approached from an engineering perspective:
 
-Level 2 C Programming added with 12 lessons covering pointers, memory, structures, bit manipulation, function pointers, a practical register-mask lab, and interview questions.
+Concept → Reference Manual → Registers → C Code → Build → Flash → Hardware → Debug
 
-Level 3 Embedded C added with 12 lessons covering volatile, const volatile, memory-mapped I/O, masks, macros, linkage, startup, linker concepts, MISRA, driver architecture, an STM32F103C6T6A GPIO driver lab, and interview practice.
+The platform focuses not only on writing code, but also on understanding how firmware interacts with microcontroller hardware.
 
+## Learning Roadmap
 
-## V1.6 Complete roadmap
-Levels 4–20 have now been populated with structured technical lesson content, engineering workflows, practical/debug sections, and interview practice. All Level 0–20 course pages are connected.
+The website contains a structured Level 0–20 learning roadmap covering:
+
+- Embedded Systems Foundations
+- Digital Electronics
+- C Programming
+- Embedded C
+- Microcontrollers
+- ARM Cortex-M
+- Memory and Registers
+- GPIO
+- Interrupts and NVIC
+- Timers
+- PWM
+- UART
+- SPI
+- I2C
+- CAN
+- ADC / EVADC
+- DMA
+- RTOS
+- Automotive Embedded Systems
+- AUTOSAR / Diagnostics
+- Advanced Embedded Systems
+
+## Practical Engineering
+
+The platform is designed around practical development and debugging, including:
+
+- Bare-metal firmware development
+- Register-level programming
+- Peripheral driver development
+- STM32 development
+- ARM Cortex-M
+- Automotive embedded systems
+- Hardware bring-up
+- Logic analyzer debugging
+- Oscilloscope debugging
+- Communication protocol analysis
+- Firmware troubleshooting
+
+## Projects
+
+Project areas include:
+
+- STM32 Bare-Metal Development
+- GPIO Driver
+- UART Driver
+- SPI Driver
+- I2C Driver
+- CAN Driver
+- Bootloader
+- Battery Management System (BMS)
+- Automotive Embedded Projects
+
+## Website Technology
+
+The website is currently built using:
+
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- Cloudflare Pages
+
+No backend or external web framework is currently required.
+
+## Run Locally
+
+Clone the repository or download the source code.
+
+Open:
+
+`index.html`
+
+directly in a browser, or run the project using a local development server such as VS Code Live Server.
+
+## Deployment
+
+The website uses the following deployment workflow:
+
+Local Development → Git → GitHub → Cloudflare Pages → Public Website
+
+Changes pushed to the `main` branch are deployed through Cloudflare Pages.
+
+## Live Website
+
+https://naveen-embedded-works-learning-website.pages.dev/
+
+## Project Status
+
+The Level 0–20 learning structure is established and the website is publicly deployed.
+
+Course content, practical examples, driver development exercises, projects, debugging material, and technical documentation will continue to be expanded progressively.
+
+## Vision
+
+Naveen Embedded Works aims to build practical embedded engineering knowledge through a simple philosophy:
+
+**Understand → Implement → Measure → Debug**
+
+The focus is on learning how real embedded systems work, not only how to write code.
