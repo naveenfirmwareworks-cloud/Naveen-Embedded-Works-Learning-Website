@@ -25,3 +25,18 @@ Desktop.ini
 node_modules/
 dist/
 .cache/
+
+# Local website maintenance scripts
+*_backup_*/
+add_*.py
+align_*.py
+check_*.py
+fix_*.py
+move_*.py
+normalize_*.py
+refine_*.py
+
+# Local QA reports
+*_report.txt
+*_report_v2.txt
+broken_link_report.txt

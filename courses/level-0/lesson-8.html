@@ -1,7 +1,34 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Debugging Fundamentals — Level 0 | Naveen Embedded Works</title><link rel="stylesheet" href="../../css/style.css"></head>
-<body><header class="site-header"><div class="container nav-wrap"><a class="brand" href="../../index.html"><span class="brand-mark">&lt;/&gt;</span><span>NAVEEN <b>EMBEDDED</b><small>WORKS</small></span></a><nav class="nav"><a href="../level-0/index.html">Course</a><a href="../../index.html#projects">Projects</a><a href="../../index.html#code">Code</a><a href="../../index.html#docs">Docs</a></nav></div></header>
+<body class="level0-lesson">
+<header class="site-header">
+<div class="container nav-wrap">
+<button class="inline-nav-btn inline-back" type="button" onclick="history.back()" aria-label="Go back">&larr; Back</button>
+
+<a class="brand" href="../../index.html">
+  <span class="brand-mark">&lt;/&gt;</span>
+  <span>NAVEEN <b>EMBEDDED</b><small>WORKS</small></span>
+</a>
+
+<nav class="nav">
+  <a href="../../index.html#learn">Learn</a>
+  <a href="../../index.html#projects">Projects</a>
+  <a href="../../index.html#code">Code</a>
+  <a href="../../index.html#blog">Blog</a>
+  <a href="../../index.html#docs">Docs</a>
+</nav>
+
+<div class="nav-actions">
+  <a class="inline-nav-btn inline-home" href="../../index.html" aria-label="Go to homepage">
+    <svg class="home-svg" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M3 10.8 12 3l9 7.8v9.2a1 1 0 0 1-1 1h-5.5v-6.2h-5V21H4a1 1 0 0 1-1-1z"/>
+    </svg>
+    <span>Home</span>
+  </a>
+</div>
+</div>
+</header>
 <main><section class="lesson-hero"><div class="container"><span class="kicker">LEVEL 00 / LESSON 08</span><h1>Debugging Fundamentals</h1><p>Learn the concept first, then connect it to registers, firmware implementation, hardware behavior and debugging.</p></div></section>
 <section class="section"><div class="container lesson-layout"><aside class="lesson-sidebar"><a href="index.html">← Course overview</a><strong>LESSONS</strong><a class="" href="lesson-1.html">01 · What is an Embedded System?</a><a class="" href="lesson-2.html">02 · MCU vs MPU</a><a class="" href="lesson-3.html">03 · Hardware vs Firmware</a><a class="" href="lesson-4.html">04 · CPU, Memory & Peripherals</a><a class="" href="lesson-5.html">05 · Clocks and Reset</a><a class="" href="lesson-6.html">06 · Toolchain Basics</a><a class="" href="lesson-7.html">07 · Build → Flash → Run</a><a class="active" href="lesson-8.html">08 · Debugging Fundamentals</a><a class="" href="lesson-9.html">09 · Mini Project</a><a class="" href="lesson-10.html">10 · Interview Questions</a></aside>
 <article class="lesson-content"><span class="kicker">01 / CONCEPT</span><h2>Reset System</h2><p>Reset puts the MCU and its peripherals into a defined startup state. Reset can originate from power-on, external reset, watchdog or software, depending on the MCU.
@@ -9,4 +36,10 @@
 After reset, the startup sequence establishes the execution environment before application code reaches main().</p>
 <div class="info-grid"><div><b>CORE IDEA</b><p>Power-on reset</p></div><div><b>ENGINEERING VIEW</b><p>External reset</p></div><div><b>WHAT TO CHECK</b><p>Watchdog reset</p></div><div><b>REMEMBER</b><p>Reset values of registers matter</p></div></div><span class="kicker">02 / PRACTICAL CHECK</span><h2>Engineer’s checklist</h2><ul><li>Power-on reset</li><li>External reset</li><li>Watchdog reset</li><li>Software reset</li><li>Reset values of registers matter</li></ul>
 <div class="code-placeholder"><div class="window-bar"><span></span><span></span><span></span><b>lesson-notes.c</b></div><pre><code><span class="comment">// Level 0 practical notes</span>
-<span class="comment">// Next iteration: register diagrams + full STM32 examples.</span></code></pre></div></article></div></section></main><footer><div class="container copyright">© 2026 Naveen Embedded Works.</div></footer></body></html>
+<span class="comment">// Next iteration: register diagrams + full STM32 examples.</span></code></pre></div>
+<div class="lesson-nav">
+  <a class="btn secondary level0-prev" href="lesson-7.html">← Previous</a>
+  <a class="btn primary level0-next" href="lesson-9.html">Mini Project →</a>
+</div>
+</article></div></section>
+</main><footer><div class="container copyright">© 2026 Naveen Embedded Works.</div></footer></body></html>
