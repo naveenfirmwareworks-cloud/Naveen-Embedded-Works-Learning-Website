@@ -1,0 +1,27 @@
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# Editor / IDE settings
+.vscode/
+.idea/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.log
+*.bak
+*~
+*.swp
+
+# Local environment files
+.env
+.env.*
+
+# Dependencies / build cache
+node_modules/
+dist/
+.cache/
